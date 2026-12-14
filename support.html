@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Speedtally</title>
+<meta name="description" content="Help for Speedtally: common questions and how to report a problem.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img src="img/speedtally-128.png" alt="" width="40" height="40">Speedtally</a>
+    <nav class="site" aria-label="Site">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+
+  <main class="prose">
+    <h1>Support</h1>
+    <p>Found a problem or have a question? <a href="https://github.com/rachid-log/speedtally/issues">Open an issue on GitHub</a>. Say which website, what you pressed, and what happened. A free GitHub account is needed to post. Please do not post personal information: issues are public.</p>
+
+    <h2>Common questions</h2>
+
+    <details>
+      <summary>The keys do nothing on a page</summary>
+      <ul>
+        <li>Click once on the page (not in a text box), then press <kbd>D</kbd> or <kbd>S</kbd>. The keys are ignored while you type in a field, and when Ctrl, Alt or Cmd is held.</li>
+        <li>Reload the page once after installing or updating Speedtally. Pages that were open before do not have it yet.</li>
+        <li>Some sites play their video inside an embedded frame from another site. Speedtally works on videos in the page itself, not inside embedded frames, so it may not reach those players.</li>
+        <li>Chrome does not let extensions run on its own pages (for example <code>chrome://</code> pages and the Chrome Web Store).</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>A site uses D, S, R or H for something else</summary>
+      <p>On a page with a video, Speedtally uses these four keys while you are not typing in a field, so the site does not get them. This version has no setting to change the keys. If this gets in your way on a site, please open an issue and name the site.</p>
+    </details>
+
+    <details>
+      <summary>The overlay covers part of the video</summary>
+      <p>Drag it anywhere on the video. It also hides by itself five seconds after the last change. Press <kbd>H</kbd> to show it again.</p>
+    </details>
+
+    <details>
+      <summary>LEFT shows --:--</summary>
+      <p>The video has no known length, for example a live stream. The speed still works; there is just no "time left" to show.</p>
+    </details>
+
+    <details>
+      <summary>My watched time looks higher than I expected</summary>
+      <p>Speedtally counts every video that is playing on a page, in any tab, including muted videos that start by themselves (previews, ads). Time saved is counted only when a video plays faster than 1x.</p>
+    </details>
+
+    <details>
+      <summary>When does a new day start?</summary>
+      <p>Days follow the UTC calendar. If you live far from UTC, your evening viewing may count on the next day.</p>
+    </details>
+
+    <details>
+      <summary>"All Time" shows only about a month</summary>
+      <p>Speedtally keeps the last 31 days or so and deletes older days by itself. Use <strong>Export CSV</strong> in the dashboard to keep a copy.</p>
+    </details>
+
+    <details>
+      <summary>How do I open the dashboard?</summary>
+      <p>Click the Speedtally button in the toolbar, then <strong>Dashboard</strong>. Or type <code>sc</code>, a space, and <code>dashboard</code> in the address bar, then press Enter.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete my data?</summary>
+      <p>Popup: <strong>Reset</strong>, then <strong>Confirm</strong>. Dashboard: <strong>Reset</strong>, then <strong>Delete Data</strong>. Removing the extension also deletes everything. See the <a href="privacy.html">privacy policy</a>.</p>
+    </details>
+  </main>
+
+  <footer class="site">
+    <p><a href="./">Home</a> · <a href="privacy.html">Privacy</a></p>
+    <p>Speedtally is not affiliated with or endorsed by Google or any video website.</p>
+  </footer>
+</div>
+</body>
+</html>

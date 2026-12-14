@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speedtally: video speed and time saved</title>
+<meta name="description" content="Speedtally is a Chrome extension: change video speed on any site with keys or a slider, see the time left at your speed, and track time watched and time saved.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img src="img/speedtally-128.png" alt="" width="40" height="40">Speedtally</a>
+    <nav class="site" aria-label="Site">
+      <a href="./" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Watch videos faster. <span class="saved">See the time you saved.</span></h1>
+      <p class="lede">Speedtally is a free Chrome extension. It changes the speed of the video on the page you are watching, shows how much time is left at that speed, and keeps a daily count of the time you watched and the time you saved by watching faster.</p>
+      <div class="pill-row">
+        <span class="pill">Works on the video player of any website</span>
+        <span class="pill">No account</span>
+        <span class="pill">Data stays on your computer</span>
+      </div>
+    </section>
+
+    <section class="feature">
+      <div class="text">
+        <h2>Time left at your speed</h2>
+        <p>When you change the speed, a small overlay shows on the video: the speed, the time left at that speed, and the time you saved today. It hides after five seconds. Drag it if it covers something.</p>
+      </div>
+      <img src="img/overlay.jpg" width="1280" height="800" alt="A lesson video with a small overlay at its top left: speed 1.75x, 18 minutes left, 41 minutes saved today.">
+    </section>
+
+    <section class="feature">
+      <div class="text">
+        <h2>One key to go faster</h2>
+        <p>Press <kbd>D</kbd> to go 0.1x faster and <kbd>S</kbd> to go 0.1x slower. <kbd>R</kbd> goes back to 1x, and again to your last speed. <kbd>H</kbd> shows the overlay. The keys do nothing while you type in a text box.</p>
+      </div>
+      <img src="img/keys.jpg" width="1280" height="800" alt="The same lesson video at 2.2x, with the keys D, S, R and H explained above it.">
+    </section>
+
+    <section class="feature">
+      <div class="text">
+        <h2>Presets and your numbers in the toolbar</h2>
+        <p>Click the toolbar button for a speed slider from 0.5x to 3x and presets from 1x to 2.5x. Below them: time watched and time saved today, this week and this month.</p>
+      </div>
+      <img src="img/popup.jpg" width="1280" height="800" alt="The Speedtally popup next to the video: a speed slider, presets, and watched and saved times for today, this week and this month.">
+    </section>
+
+    <section class="feature">
+      <div class="text">
+        <h2>A dashboard for your last 30 days</h2>
+        <p>Charts of time watched and time saved per day, your average speed, a day-by-day table and a CSV export. Open it from the popup, or type <code>sc dashboard</code> in the address bar. Light and dark theme.</p>
+      </div>
+      <img src="img/dashboard.jpg" width="1280" height="800" alt="The Speedtally dashboard: totals, a daily bar chart of watched and saved time, and a speed efficiency chart.">
+    </section>
+
+    <h2 class="section">Keys</h2>
+    <table class="keys">
+      <tr><td><kbd>D</kbd></td><td>0.1x faster</td></tr>
+      <tr><td><kbd>S</kbd></td><td>0.1x slower</td></tr>
+      <tr><td><kbd>R</kbd></td><td>back to 1x; press again for your last speed</td></tr>
+      <tr><td><kbd>H</kbd></td><td>show the overlay</td></tr>
+    </table>
+
+    <h2 class="section">Privacy in one line</h2>
+    <p class="prose">Speedtally keeps two numbers per day, seconds watched and seconds saved, in your own browser for about 31 days. It keeps no page addresses or video titles and sends nothing anywhere. <a href="privacy.html">Read the privacy policy</a>.</p>
+  </main>
+
+  <footer class="site">
+    <p>Questions or a problem? <a href="support.html">Support</a> · <a href="https://github.com/rachid-log/speedtally/issues">Report an issue</a></p>
+    <p>Speedtally is not affiliated with or endorsed by Google or any video website.</p>
+  </footer>
+</div>
+</body>
+</html>
